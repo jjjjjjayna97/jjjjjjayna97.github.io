@@ -1,0 +1,126 @@
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+.about{
+  font-size: 16px;
+  font-weight: 100;
+  color: gray;
+  margin-bottom: 16px;
+}
+
+.avatar{
+  width: 210px;
+  height: 210px;
+  margin-bottom: 40px;
+  --r: 20px; /* control the radius */
+  aspect-ratio: 1.5;
+  padding: var(--r);
+  background: #306dce;
+  mask: 
+    radial-gradient(50% 50%,#0000 66%,#000 67%) round 
+     var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r)), 
+    conic-gradient(#000 0 0) content-box;
+}
+
+.button {
+  padding: 16px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: #eceda8;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  color: #306dce;
+  letter-spacing: 1.5px;
+  font-size: 15px;
+  transition: all 0.5s ease;
+  text-decoration: none;
+}
+
+.button:hover {
+  letter-spacing: 3px;
+  background-color: #306dce;
+  color: #eceda8;
+  box-shadow: #306dce 0px 7px 29px 0px;
+}
+
+.button:active {
+  letter-spacing: 3px;
+  background-color: #306dce;
+  color: #eceda8;
+  box-shadow: #306dce 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+
+.contact{
+  margin-bottom: 32px;
+}
+
+.contact-item{
+  margin-bottom: 4px;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-icon{
+  margin-right: 4px;
+  color: #306dce;
+}
+
+.container{
+    background-image: linear-gradient(to right, rgb(255, 255, 255,1), rgba(255,255,255,0.7)), url('https://images.unsplash.com/photo-1690228254548-31ef53e40cd1?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-position: bottom left;
+    min-height: 100vh;
+    padding-left: 128px;
+    padding-right: 128px;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    padding-left: 48px;
+    padding-right: 48px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
+
+.content{
+  max-width: 500px;
+}
+
+.job{
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.name{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 48px;
+  margin-bottom: 2px;
+}
+
+@media screen and (max-width: 768px) {
+  .name {
+    font-size: 36px;
+  }
+}
+
+.title {
+  font-size: 72px;
+  font-weight: 600;
+  text-align: center;
+}
